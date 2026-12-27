@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.1
+
+### Aviso
+
+- README y descripción indican que el servicio no está disponible hoy. No cambian URLs, scopes ni herramientas.
+
 ## 2.1.0
 
 ### Nuevo: servidor Insights

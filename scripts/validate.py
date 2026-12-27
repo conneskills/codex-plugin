@@ -12,7 +12,7 @@ PLUGIN_ROOT = ROOT / "plugins" / "conneskills"
 FRONTMATTER = re.compile(r"^---\n(.*?)\n---\n", re.S)
 errors: list[str] = []
 
-EXPECTED_VERSION = "2.1.0"
+EXPECTED_VERSION = "2.1.1"
 EXPECTED_SERVERS = {
     "conneskills-knowledge": {
         "url": "https://app.conneskills.com/api/mcp/knowledge",

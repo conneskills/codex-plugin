@@ -1,6 +1,6 @@
 # Conneskills — plugin para Codex
 
-> **The Conneskills service is not available today.** Installing this plugin will not connect to it.
+> **The service is not available today.** The Conneskills service this plugin connects to is not available, so installing or using it will fail. There is no date for its return.
 
 Conecta Codex con seis superficies gobernadas de Conneskills: **Knowledge**,
 **Connectors**, **Code**, **Memory**, **Planning** e **Insights**. Cada una usa

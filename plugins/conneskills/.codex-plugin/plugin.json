@@ -1,7 +1,7 @@
 {
   "name": "conneskills",
-  "version": "2.1.0",
-  "description": "The Conneskills service is not available today. Governed company knowledge, live connector data, code intelligence, memory, planning, and the signals radar for Codex.",
+  "version": "2.1.1",
+  "description": "The service is not available today. Governed company knowledge, live connector data, code intelligence, memory, planning, and the signals radar for Codex.",
   "author": {
     "name": "Conneskills",
     "url": "https://conneskills.com"
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "Conneskills",
     "shortDescription": "The service is not available today.",
-    "longDescription": "The Conneskills service is not available today. Connect Codex to Conneskills Knowledge, Connectors, Code, Memory, Planning, and Insights through six independently authorized MCP resources.",
+    "longDescription": "The service is not available today. Connect Codex to Conneskills Knowledge, Connectors, Code, Memory, Planning, and Insights through six independently authorized MCP resources.",
     "developerName": "Conneskills",
     "category": "Productivity",
     "capabilities": [
